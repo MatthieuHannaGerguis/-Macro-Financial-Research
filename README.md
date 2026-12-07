@@ -1,18 +1,18 @@
 # Macro-Financial Research — Un gros détenteur de bitcoins dans un petit pays
 
-> 🚧 **Projet en cours** — ce travail de recherche est toujours en développement. Le notebook, les résultats et les conclusions présentés ici sont provisoires et vont encore évoluer.
+> 🚧 **Projet pas encore terminé** — ce travail de recherche est toujours en cours. Le notebook, les résultats et les conclusions présentés ici sont provisoires et vont encore évoluer.
 
 **PPE Recherche – ECE Paris · 2026**
 Alexis Hanna Gerguis, Matthieu Hanna Gerguis, Gwenn Hasle, Pierre Gillardin, Roman Maignan Le Guillou
 Tuteur : M. Duc Pham-Hi
 
-## Les deux fichiers principaux
+## Les fichiers principaux
 
 | Fichier | Contenu |
 |---|---|
 | 📄 [**Article de D. Pham-Hi (2025)**](Article_Pham-Hi_2025_Extending_Hall-Taylor-Woodford_to_incorporate_Cryptocurrencies.pdf) | *Extending Hall-Taylor-Woodford to incorporate Cryptocurrencies – holding investor behavior*, CRC 2025. L'article de recherche sur lequel repose tout le projet. |
-| 💻 [**Notebook (en cours)**](Notebook_en_cours.ipynb) | Notre code : le modèle de l'article, étendu au bitcoin, et nos simulations. |
-| 🖼️ [Aperçu du notebook](Notebook_en_cours_apercu.html) | Le même notebook avec tous les graphiques et résultats (à télécharger puis ouvrir dans un navigateur). |
+| 📐 [**Le modèle de M. Pham-Hi et notre extension**](Modele_Pham-Hi_et_notre_extension_formalisation_mathematique.pdf) | Formalisation mathématique complète (LaTeX) : IS-LM statique, prix et inflation à la Hall-Taylor, secteur crypto de l'article, puis notre extension jusqu'au seuil de bascule. |
+| 💻 [**Notebook (pas encore terminé)**](Notebook%20(pas%20encore%20termin%C3%A9).ipynb) | Notre code : le modèle de l'article, étendu au bitcoin, et nos simulations. |
 
 ## Problématique
 
@@ -40,8 +40,8 @@ Le modèle est un **IS-LM dynamique à la Hall-Taylor**, repris de l'article de 
 .
 ├── README.md
 ├── Article_Pham-Hi_2025_Extending_Hall-Taylor-Woodford_to_incorporate_Cryptocurrencies.pdf
-├── Notebook_en_cours.ipynb
-├── Notebook_en_cours_apercu.html
+├── Modele_Pham-Hi_et_notre_extension_formalisation_mathematique.pdf
+├── Notebook (pas encore terminé).ipynb
 ├── documents_pham_hi/          # autres documents fournis par M. Pham-Hi
 │   └── Slides_Pham-Hi_VEAM_2025.pdf
 └── documents_groupe/           # documents de travail du groupe
@@ -50,7 +50,6 @@ Le modèle est un **IS-LM dynamique à la Hall-Taylor**, repris de l'article de 
     ├── Comprendre_nos_deux_axes_finance-fiction_et_crypto_quantitatif.docx
     ├── Comprendre_le_projet_Crypto_IA_ISLM.pdf
     ├── 2026-11-12_Mise_a_niveau_IS-LM_choc_crypto.pdf
-    ├── 2026-11-12_Modele_Pham-Hi_et_notre_extension.pdf
     └── Comment_faire_un_projet_de_these_ou_de_recherche_Didier_Courbet.pdf
 ```
 
@@ -58,7 +57,7 @@ Le modèle est un **IS-LM dynamique à la Hall-Taylor**, repris de l'article de 
 
 ```bash
 pip install numpy pandas matplotlib jupyter
-jupyter notebook Notebook_en_cours.ipynb
+jupyter notebook "Notebook (pas encore terminé).ipynb"
 ```
 
 La partie 3 utilise les données bitcoin de [Coin Metrics](https://github.com/coinmetrics/data) : si le fichier local n'est pas présent, le notebook le télécharge directement.
